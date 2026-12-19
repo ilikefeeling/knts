@@ -16,6 +16,6 @@ export const config = {
      * - favicon.ico, sw.js, manifest.json
      * - static file extensions (svg, png, jpg, jpeg, gif, webp, ico, json, js, xlsx, css)
      */
-    '/((?!_next/static|_next/image|favicon.ico|sw\\.js|manifest\\.json|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|json|js|xlsx|css)$).*)',
+    '/((?!_next/static|_next/image|favicon.ico|robots\\.txt|sitemap\\.xml|sw\\.js|manifest\\.json|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|json|js|xlsx|css)$).*)',
   ],
 }
